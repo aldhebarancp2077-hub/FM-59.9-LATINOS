@@ -38,3 +38,8 @@ Mi intencion con este mod no es reemplazar el alma y el oficio de los artistas h
 
 ### Instalacion
 Extrae las carpetas `archive` y `bin` en el directorio raiz de **Cyberpunk 2077** (o instala mediante Mod Organizer 2 / Vortex).
+
+---
+
+## Full Tracklist & YouTube Links
+Listen to all original tracks in [TRACKLIST.md](TRACKLIST.md).
