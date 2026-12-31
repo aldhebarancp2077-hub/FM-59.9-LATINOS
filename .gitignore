@@ -1,0 +1,9 @@
+﻿*.mp3
+*.wav
+*.ogg
+meta.ini
+*.log
+*.zip
+*.7z
+Thumbs.db
+.DS_Store
