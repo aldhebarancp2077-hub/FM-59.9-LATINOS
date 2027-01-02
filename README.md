@@ -4,7 +4,7 @@
 
 A custom radio station dedicated to Hispanic and Latino culture in Night City, featuring original AI-generated tracks, custom DJ intros, and a custom dashboard/HUD icon.
 
-- **Author:** AldheBaran ([Nexus Mods](https://https://nexusmods.com/profile/AldheBaraan) | [YouTube @AldheBaranCP2077](https://https://youtube.com/@AldheBaranCP2077))
+- **Author:** AldheBaran ([Nexus Mods](https://nexusmods.com/profile/AldheBaraan) | [YouTube @AldheBaranCP2077](https://youtube.com/@AldheBaranCP2077))
 
 ---
 
